@@ -1,0 +1,4 @@
+-keep class com.nestor.app.domain.model.** { *; }
+-keep class com.nestor.app.data.remote.dto.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
